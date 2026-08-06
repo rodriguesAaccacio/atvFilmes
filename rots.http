@@ -1,0 +1,29 @@
+GET http://localhost:6666/todos-filmes
+
+###
+
+POST http://localhost:6666/cadastrar-filme
+Content-Type: application/json
+
+{
+    "titulo": "Carros",
+    "genero": "Animação",
+    "duracao": 117,
+    "classificacao": "Livre"
+}
+
+###
+
+PUT http://localhost:6666/atualizar-filme/1
+Content-Type: application/json
+
+{
+    "titulo": "Up: Altas Aventuras",
+    "genero": "Animação",
+    "duracao": 96,
+    "classificacao": "Livre"
+}
+
+###
+
+DELETE http://localhost:6666/apagar-filme/1
